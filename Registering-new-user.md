@@ -1,2 +1,11 @@
-Click 'zxczxc' to register a new user
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-front.png)
+
+![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-fields.png)
+
+![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-verifyemail.png)
+
+![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-registerauthenticator.png)
+
+![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-authenticatornext.png)
+
+![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-authenticatorfinished.png)
