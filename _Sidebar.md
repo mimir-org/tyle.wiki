@@ -2,5 +2,5 @@
 
 [Logging in](https://github.com/mimir-org/typelibrary/wiki/Logging-in)
 
-[Filtering types](https://github.com/mimir-org/typelibrary/wiki/Filtering-types)
+[Tyle](https://github.com/mimir-org/typelibrary/wiki/Tyle)
 
