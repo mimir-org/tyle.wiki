@@ -1,1 +1,1 @@
-Sidebar[Tyle prod](https://tyle.imftools.com/)
+[Registering new user](https://github.com/mimir-org/typelibrary/wiki/Registering-new-user)
