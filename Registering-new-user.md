@@ -9,3 +9,7 @@
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-authenticatornext.png)
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-authenticatorfinished.png)
+
+![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-login.png)
+
+![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/front-pageusermenucontact.png)
