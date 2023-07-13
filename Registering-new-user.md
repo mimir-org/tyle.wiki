@@ -22,7 +22,11 @@ Your new Tyle account setup is now complete and you have read access to Tyle. Th
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-authenticatorfinished.png)
 
+In the login screen enter your email, password and the authenticator code:
+
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-login.png)
+
+You will then be presented with the Tyle main page. And since you only have 'read access' you can't create new types. At the top right corner you can look at your account and change some basic account settings. In this menu you will also find the 'Contact' entry. If you click this you can find the managers for the organizations. To be able to create new types the manager for your chosen organization needs to give you higher access levels than the basic 'read' access. If this is not done within a reasonable amount of time you can find your manager email here and send him/her an polite email that you need higher access level than the basic 'read' access:  
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/front-pageusermenu.png)
 
