@@ -18,7 +18,7 @@ After you have added Tyle to your authenticator click the 'Next' button:
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-authenticatornext.png)
 
-The manager of your chosen organization has now recieved an email that you just registered and he/she needs to give you an appropriate access level (beyond the basic access). The manager set the access level in the 'Accsess' screen:
+The manager of your chosen organization has now recieved an email that you just registered and he/she needs to give you an appropriate access level (beyond the basic access). The manager set the access level in the 'Access' page, and you will receive an email when new access is given:
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/manager-giveaccsess.png) 
 
@@ -40,8 +40,6 @@ If you click 'Contact' you can find the managers for the organizations. To be ab
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/front-pageusermenucontact.png)
 
-The organization manager can view and edit account permissions in the 'Settings' screen (accessed from the top right):
+When the manager have given you access, you can see your access level in your profile menu:
 
-![](URL)
-
-When the manager set a permision you will recieve an email.
+![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/user-accesslevel.png)
