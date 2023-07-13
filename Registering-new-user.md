@@ -18,7 +18,11 @@ After you have added Tyle to your authenticator click the 'Next' button:
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-authenticatornext.png)
 
-The manager of your chosen organization has now recieved an email that you just registered and he/she needs to give you an appropriate access level (beyond the basic 'read' access). If you experience problems with the registration and/or QR code and/or authenticator and/or password you have the option to click 'Account recovery' at the main login screen. 
+The manager of your chosen organization has now recieved an email that you just registered and he/she needs to give you an appropriate access level (beyond the basic access). The manager set the access level in the 'Accsess' screen:
+
+![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/manager-giveaccsess.png) 
+
+If you experience problems with the registration and/or QR code and/or authenticator and/or password you have the option to click 'Account recovery' at the main login screen. 
 
 Your new Tyle account setup is now complete and you have read access to Tyle. Click 'Return' to goto the login screen: 
 
@@ -35,3 +39,9 @@ You will then be presented with the Tyle main page. And since you only have 'rea
 If you click 'Contact' you can find the managers for the organizations. To be able to create new types the manager for your chosen organization needs to give you higher access level than the basic 'read' access. If this is not done within a reasonable amount of time you can find your manager email and send him/her a polite email that you need higher access level:  
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/front-pageusermenucontact.png)
+
+The organization manager can view and edit account permissions in the 'Settings' screen (accessed from the top right):
+
+![](URL)
+
+When the manager set a permision you will recieve an email.
