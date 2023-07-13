@@ -18,7 +18,7 @@ After you have added Tyle to your authenticator click the 'Next' button:
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-authenticatornext.png)
 
-Your new Tyle account setup is now complete and you have read access to Tyle. The manager of your chosen organization has now recieved an email that you just registered and he/she needs to give you an appropriate access level (beyond the basic 'read' access). Click 'Return' to goto the login screen: 
+Your new Tyle account setup is now complete and you have read access to Tyle. The manager of your chosen organization has now recieved an email that you just registered and he/she needs to give you an appropriate access level (beyond the basic 'read' access). If you experience problems with the registration and/or QR code and/or authenticator and/or password you have the option to click 'Account recovery' at the main login screen. Click 'Return' to goto the login screen: 
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-authenticatorfinished.png)
 
