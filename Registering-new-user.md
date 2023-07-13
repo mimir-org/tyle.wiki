@@ -24,7 +24,7 @@ Your new Tyle account setup is now complete and you have read access to Tyle. Cl
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-authenticatorfinished.png)
 
-In the login screen enter your email, password and the authenticator code:
+In the login screen enter your email, password and the authenticator code (the code 447122 used in the screenshot is just an example):
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-login.png)
 
