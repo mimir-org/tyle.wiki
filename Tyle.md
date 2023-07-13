@@ -14,9 +14,11 @@ In the screenshot below, the user creates a new 'Aspect Object':
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/user-aspectobjectfields.png)
 
+When the aspect object is created it will have 'Draft' status. When in 'Draft' the user can choose to 'clone', 'edit', 'request approval' or 'delete' the object.
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/user-aspectobjectcreated.png)
 
+When the user is satisfied with the new type he/she can 'request approval' and the new status will be 'Pending approval'. Then a user with minimum 'Approve' access needs to approve the new type. When it is approved you will receive an email. 
 
 
 
