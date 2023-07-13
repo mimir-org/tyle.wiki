@@ -43,6 +43,7 @@ If you click 'Contact' you can find the managers for the organizations. To be ab
 When the manager have given you access, you can see your access level in your profile menu:
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/user-accesslevel.png)
+
 You will also receive an email when you are given a new access level.
 
 You are now ready to [create some types.](https://github.com/mimir-org/typelibrary/wiki/Tyle)
