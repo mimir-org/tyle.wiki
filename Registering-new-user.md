@@ -44,4 +44,4 @@ When the manager have given you access, you can see your access level in your pr
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/user-accesslevel.png)
 
-You are now ready to ![create some types.](https://github.com/mimir-org/typelibrary/wiki/Tyle)
+You are now ready to [create some types.](https://github.com/mimir-org/typelibrary/wiki/Tyle)
