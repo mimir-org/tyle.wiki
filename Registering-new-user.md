@@ -10,7 +10,7 @@ Tyle will now send an email to you with a registration code you need to enter in
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-verifyemail.png)
 
-Then you must use an authenticator and scan the QR code with the phone camera. We recommend using 'Microsoft Authenticator'. You will find this in the App store on your phone. In the authenticator. To scan the Tyle QR code you click the + icon at the top and then choose personal or jobb account. When you have chosen the account type you choose 'Scan QR code'. When the QR code is scanned it will add a new account for Tyle in your authenticator. Typically the name for this accound will be your email address domain. We recommend you rename the new account entry in the authenticator to something like 'Tyle (production)':
+Then you must use an authenticator and scan the QR code with the phone camera. We recommend using 'Microsoft Authenticator' if you don't already have an authenticator installed on your phone. You can find the 'Microsoft Authenticator' in the App store on your phone. To scan the Tyle QR code you can click the + icon at the top and then choose personal or jobb account. When you have chosen the account type you click 'Scan QR code' and point your phone camera at the QR code on the screen. When the QR code is scanned it will add a new account for Tyle in your authenticator. Typically the name for the accound will be your email addresses domain. We recommend you rename the account entry in the authenticator to something like 'Tyle (production)':
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-registerauthenticator.png)
 
