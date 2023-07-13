@@ -1,3 +1,4 @@
+Navigate to https://tyle.imftools.com and click 'Sign up'
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-front.png)
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/signup-fields.png)
