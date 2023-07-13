@@ -1,4 +1,4 @@
-If you don't have registered a Tyle user, you can read the [Registering new user](https://github.com/mimir-org/typelibrary/wiki/Registering-new-user) page.
+If you don't have registered a Tyle user, you can read the [Registering new user](https://github.com/mimir-org/typelibrary/wiki/Registering-new-user) wiki page.
 
 
 This is the Tyle main page. Here you can search for types, create, edit, clone, delete and request approval or approve a type (depending on your permission). The screenshot below shows a user that don't have any permissions yet, and the 'Create' button is disabled:
