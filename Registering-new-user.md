@@ -30,6 +30,6 @@ You will then be presented with the Tyle main page. And since you only have 'rea
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/front-pageusermenu.png)
 
-If you click 'Contact' you can find the managers for the organizations. To be able to create new types the manager for your chosen organization needs to give you higher access levels than the basic 'read' access. If this is not done within a reasonable amount of time you can find your manager email here and send him/her an polite email that you need higher access level than the basic 'read' access:  
+If you click 'Contact' you can find the managers for the organizations. To be able to create new types the manager for your chosen organization needs to give you higher access level than the basic 'read' access. If this is not done within a reasonable amount of time you can find your manager email and send him/her a polite email that you need higher access level:  
 
 ![](https://github.com/mimir-org/typelibrary/blob/dev/src/server/Images/wiki/front-pageusermenucontact.png)
